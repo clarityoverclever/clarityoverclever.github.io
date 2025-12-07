@@ -205,7 +205,6 @@ Resolve-Error -Domain Private -Type Error -ErrorRecord $Error[0]
 ```
 
 ## Final thoughts
-## Final Thoughts
 
 Error handling in PowerShell doesn’t have to be limited to `try`/`catch` blocks scattered throughout your scripts. By introducing **error domains** and **error types** as enums, you gain type safety, IDE support, and a consistent way to classify errors. Pairing those enums with **script blocks stored in hashtables** unlocks dynamic, extensible error-handling logic that adapts to the situation at hand.
 

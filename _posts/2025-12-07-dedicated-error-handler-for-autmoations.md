@@ -52,7 +52,7 @@ if ($myValue -eq [NAME]::Value1) {
 
 ## More About Enums
 
-Enums have a wide range of applications in PowerShell, but for error handling my primary goals are **type safety** and **tool support**. Additionally, defining enums allows specified domain values can be enforced, and the IDE will automatically surface those options to the developer.  
+Enums have a wide range of applications in PowerShell, but for error handling my primary goals are **type safety** and **tool support**. Additionally, defining enums allows that specified domain values can be enforced, and the IDE will automatically surface those options to the developer.  
 
 This approach ensures that error handling remains consistent and predictable. You can also use enums in the same way to define error types, and both domains and types can be expanded to cover additional scenarios; for example, distinguishing between *recoverable* vs. *unrecoverable* errors, or separating *console* vs. *GUI* domains.
 

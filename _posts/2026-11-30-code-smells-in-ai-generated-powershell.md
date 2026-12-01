@@ -1,5 +1,5 @@
 ---
-title: "Code Smells in AI Generated PowerShell - Regex Matching"
+title: "Code Smells in AI Generated PowerShell"
 author: "Keith Marshall"
 date: 2026-11-30
 categories: [code smells, tutorial]
